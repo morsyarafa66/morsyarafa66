@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Morsy Rafa!
+# 👋 Hi, I'm Morsy Arafa!
 
 [![GitHub followers](https://img.shields.io/github/followers/morsyarafa66?label=Follow&style=social)](https://github.com/morsyarafa66)
 [![Email](https://img.shields.io/badge/Email-morsyarafa66%40gmail.com-red)](mailto:morsyarafa66@gmail.com)
